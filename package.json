@@ -1,0 +1,32 @@
+{
+  "name": "quizzo",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "test": "vitest",
+    "build": "vue-tsc && vite build",
+    "preview": "vite preview",
+    "coverage": "vitest run --coverage",
+    "type-check": "vue-tsc --noEmit",
+    "tailwind:init": "tailwindcss init -p"
+  },
+  "dependencies": {
+    "@tailwindcss/vite": "^4.2.1",
+    "axios": "^1.13.6",
+    "tailwindcss": "^4.2.1",
+    "vue": "^3.4.5",
+    "vue-router": "^4.2.5"
+  },
+  "devDependencies": {
+    "@types/node": "^25.3.5",
+    "@vitejs/plugin-vue": "^5.0.0",
+    "jsdom": "^28.1.0",
+    "sass": "^1.75.0",
+    "typescript": "^5.9.3",
+    "vite": "^5.0.0",
+    "vite-plugin-pwa": "^0.19.8",
+    "vitest": "^2.0.2",
+    "vue-tsc": "^3.2.5"
+  }
+}
